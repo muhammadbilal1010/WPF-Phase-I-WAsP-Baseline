@@ -6,7 +6,7 @@ A hybrid wind power forecasting system for the **49.3 MW Artistic Energy (AEPL) 
 
 **Phase I result:** the standalone WAsP physical baseline, validated against 103,488 SCADA records, achieved **R² = 0.9671**, MAE **2.2514 MW** (nMAE 4.57%) and RMSE **2.9246 MW** (nRMSE 5.93%). Full metrics are in [`results.md`](results.md); the complete progress report is [`FYP_Report.pdf`](FYP_Report.pdf).
 
-![Phase I workflow](images/workflow.png)
+![Project architecture — Phase I baseline generation and Phase II planned enhancement](images/project-architecture.png)
 
 ## Project Overview
 
@@ -101,7 +101,7 @@ WPF-Phase-I-WAsP-Baseline/
 ├── FYP_Report.pdf        # Phase I progress report (18 pages)
 ├── results.md            # Baseline evaluation metrics and methodology
 ├── images/
-│   ├── workflow.png          # Phase I workflow diagram
+│   ├── project-architecture.png  # Project architecture from the FYP report
 │   └── baseline-metrics.png  # Error metrics chart
 ├── README.md
 └── .gitignore

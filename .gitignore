@@ -1,0 +1,25 @@
+# Confidential project assets — never commit WAsP/QGIS project files or SCADA data
+*.map
+*.owc
+*.gwc
+*.wtg
+*.wrg
+*.tab
+*.lib
+*.wsp
+*.qgz
+*.qgs
+*.shp
+*.shx
+*.dbf
+*.prj
+*.tif
+*.tiff
+*SCADA*
+*scada*
+
+# MATLAB / OS
+*.asv
+*.mat
+.DS_Store
+Thumbs.db

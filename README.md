@@ -89,7 +89,7 @@ What this repository does share is the methodology, the project documentation an
 
 ## Related WPF Repositories
 
-- [WPF Using Random Forest and XGBoost](https://github.com/muhammadbilal1010/WIND-POWER-FORECATING) — ensemble regression on turbine data (XGBoost R² 0.996892)
+- [WPF Using Random Forest and XGBoost](https://github.com/muhammadbilal1010/WPF-using-XGboost-randomForest) — ensemble regression on turbine data (XGBoost R² 0.996892)
 - [WPF Using Regression Models on MATLAB](https://github.com/muhammadbilal1010/WPF-Using-Regression-Models-on-MATLAB) — five regression models compared (Ridge R² 0.94415)
 - [WPF Using Frequency-Time Routing](https://github.com/muhammadbilal1010/WPF-using-FrequencyTimeRouting) — RouteTS in MATLAB (average MSE 0.5380)
 - [WPF — RouteTS and Other Baseline Models](https://github.com/muhammadbilal1010/WPF-ROUTE-TS-and-other-baseline-models) — RouteTS vs Linear/NLinear/DLinear/FITS/Autoformer
